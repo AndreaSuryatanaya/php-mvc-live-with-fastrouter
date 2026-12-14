@@ -1,0 +1,21 @@
+{
+    "name": "andreasuryatanaya/php-fastrouter-live",
+    "description": "php-mvc-fastroute",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "AndreaSuryatanaya",
+            "email": "andreasemut@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "nikic/fast-route": "^1.3"
+    }
+}
